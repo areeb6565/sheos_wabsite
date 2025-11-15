@@ -1,0 +1,86 @@
+BY Ali.logo {
+    max-width: 80px;
+    ;
+}
+
+.logo>img {
+    width: 100%;
+}
+
+/* .carousel{
+    width: 100%;
+    height: 300px;
+} */
+.carousel img {
+    width: 100%;
+    height: 100vh;
+}
+.cart{
+    cursor: pointer;
+}
+.btn > button{
+    border-radius: 7px;
+    background-color: pink;
+    color: purple;
+    font-size: anypx;
+}
+.nav li{
+    cursor: pointer;
+}
+.logo > img{
+    cursor: pointer;
+}
+.lp{
+    cursor: default;
+}
+.logo > h1{
+    font-size: 30px;
+    margin: 30px;
+    padding: 0%;
+    cursor: pointer;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.footer{
+     background-color: any;
+}
+.list li{
+    list-style-type: none;
+}
+.list a{
+    list-style-type: none;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.develope a{
+    font-size: 20px;
+}
+.develope a{
+    text-decoration: none;
+    color: purple;
+}
+.signup{
+    text-decoration: none;
+    color: purple;
+}
+.login{
+    text-decoration: none;
+    color: purple;
+}
+.whatsapp{
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    position: fixed;
+    right: 20px;
+    bottom: 10px;
+    z-index: 1;
+    cursor: pointer;
+}
+.whatsapp img{
+    width: 100%;
+}
